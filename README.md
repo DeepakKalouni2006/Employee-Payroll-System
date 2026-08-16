@@ -2,7 +2,7 @@
 
 A desktop application developed using C# WinForms and SQL Server.
 
-## Features
+## Features -:
 - Employee Management
 - Add Employee
 - Update Employee
